@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f4f7f3;
+}
+
+.main-content {
+    flex: 1;
+    margin-left: 250px;
+    padding: 30px;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background:
+        radial-gradient(circle at top left, rgba(27, 94, 32, 0.08), transparent 22%),
+        linear-gradient(180deg, #f4f7f3 0%, #eef4ef 100%);
+    color: #1f2937;
+}
+
+.main-content {
+    padding: 28px;
+}
+
+.page-header {
+    margin-bottom: 24px;
+}
+
+.page-header h1 {
+    margin: 0 0 8px;
+    color: #1b5e20;
+}
+
+.page-header p {
+    color: #5f6d64;
+    max-width: 800px;
+    line-height: 1.6;
+}
+
+.header-content h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+    color: #203126;
+}
+
+.header-content p {
+    margin: 0;
+    color: #5d6c61;
+    line-height: 1.6;
+}
+
+.success-message {
+    background: #ecf8ee;
+    color: #1f6b34;
+    border: 1px solid #cde8d2;
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.template-card {
+    background: #ffffff;
+    border: 1px solid #e5ebe5;
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 14px 34px rgba(35, 64, 42, 0.06);
+}
+
+.template-header {
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eef2ee;
+}
+
+.template-header h2 {
+    margin: 0;
+    color: #24412b;
+    font-size: 22px;
+}
+
+.template-card p {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #34473b;
+}
+
+textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 14px;
+    border: 1px solid #d8e1d8;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+    resize: vertical;
+    box-sizing: border-box;
+    margin-bottom: 16px;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #3f8f55;
+    box-shadow: 0 0 0 3px rgba(63, 143, 85, 0.12);
+}
+
+.placeholder-box {
+    background: #f7faf7;
+    border-left: 4px solid #2e7d32;
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 18px;
+}
+
+.placeholder-box strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #24412b;
+}
+
+.placeholder-box code {
+    display: inline-block;
+    background: #edf5ee;
+    border-radius: 6px;
+    padding: 4px 8px;
+    margin: 4px;
+    color: #21552d;
+}
+
+.save-btn {
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.save-btn:hover {
+    background: #256628;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        padding: 16px;
+    }
+
+    .template-card {
+        padding: 18px;
+    }
+
+    .header-content h1 {
+        font-size: 24px;
+    }
+}
